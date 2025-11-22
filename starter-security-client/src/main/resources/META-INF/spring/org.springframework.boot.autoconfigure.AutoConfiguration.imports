@@ -1,0 +1,6 @@
+com.onesofts.security.config.OAut2LogoutHandler
+com.onesofts.security.config.OAut2ClientWebSecurity
+com.onesofts.security.config.DevWebSecurity
+com.onesofts.security.config.Auth2ResourceServerClientSecurity
+com.onesofts.security.config.OAut2ClientConfig
+com.onesofts.security.controller.AuthentificationController

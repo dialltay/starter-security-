@@ -1,0 +1,2 @@
+com.onesofts.security.config.Auth2ResourceServerWebSecurity
+com.onesofts.security.config.DevWebSecurity

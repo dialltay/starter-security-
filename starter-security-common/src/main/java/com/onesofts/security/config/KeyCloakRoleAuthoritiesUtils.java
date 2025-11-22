@@ -1,4 +1,4 @@
-package com.onesofts.security.common;
+package com.onesofts.security.config;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.GrantedAuthority;
@@ -8,7 +8,7 @@ import java.util.*;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-import static com.onesofts.security.common.RoleUtils.ROLE_PREFIX;
+import static com.onesofts.security.config.RoleUtils.ROLE_PREFIX;
 
 @RequiredArgsConstructor
 public class KeyCloakRoleAuthoritiesUtils {

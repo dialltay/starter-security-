@@ -1,4 +1,4 @@
-package com.onesofts.security.common;
+package com.onesofts.security.config;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.core.convert.converter.Converter;
